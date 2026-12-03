@@ -37,4 +37,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 // #define TAPPING_TERM 150 // HOLD判定までのms
 
+#define PERMISSIVE_HOLD_PER_KEY
+#define QUICK_TAP_TERM_PER_KEY
+
 #define KEYBALL_CPI_DEFAULT 900 // マウス速度 (default: 500)
